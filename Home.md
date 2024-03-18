@@ -17,3 +17,11 @@ We use a flash drive it is better than ram because it saves your data even when 
 Sources
 
 https://www.minitool.com/news/disk-write-caching.html
+
+
+The performance monitor records data from different I/o sources and creates reports to easily track system status
+interrupt requests stops the system when certain conditions are met such as typing on a keyboard or clicking the mouse. They prompt the system to stop the current task and put itself into a mode where it can accept data from another source.
+An I/O port is the place where an input device connects to the output port of the computer
+Counters are used to measure performance by counting the number of occurrences for any given metric 
+A data collector set is a custom view set by the user to watch for specific data point and then create a report based off the data 
+
