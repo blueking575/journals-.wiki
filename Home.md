@@ -25,3 +25,10 @@ An I/O port is the place where an input device connects to the output port of th
 Counters are used to measure performance by counting the number of occurrences for any given metric 
 A data collector set is a custom view set by the user to watch for specific data point and then create a report based off the data 
 
+Network topology refers to the way a network is set up and how devices are connected within a network. This topology can be either physical, logical or both.
+LAN is local area network while WAN is wide area network. LAN can be referring to a neighborhood or a private network in a residence. WAN are generally entire geographic areas like the northeast or the west coast.
+The OSI 7 layer model is a way of understanding packet creation but more broadly refers to the way information is transmitted through networks. It’s used to define the destination for outgoing packets or when analyzing packets traveling over the network.
+A MAC address stands for medium access control. It is a 48 bit network identifier where the first half re[resents the organization who made the device and the second half is the serial number to the individual device.
+An Ip address stands for internet protocol address and is the addressing system used to send packets across the public internet. The two types that are used are IPv4 and IPv6.
+
+
