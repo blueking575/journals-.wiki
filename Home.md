@@ -32,3 +32,10 @@ A MAC address stands for medium access control. It is a 48 bit network identifie
 An Ip address stands for internet protocol address and is the addressing system used to send packets across the public internet. The two types that are used are IPv4 and IPv6.
 
 
+
+Iotop shows systems performance and running processes as well as an overview of hard disks read and write speed.
+ioping reads the status of the input output of the hard disk
+Iostat monitors the io’s of the CPU
+Sysbench monitors the ram
+
+
